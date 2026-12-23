@@ -11,7 +11,63 @@
 
 <img src="assets/focus.svg" width="100%" alt="Focus areas: cybersecurity, web development, machine learning and hardware / IoT" />
 
-<img src="assets/skills.svg" width="100%" alt="Technologies used in my projects: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Supabase and Git" />
+
+<!-- TECHNOLOGY STACK -->
+
+<h2 align="center">⚡ Technology Stack</h2>
+
+<h3>01 / Programming Languages</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=dart" width="48" alt="Dart" title="Dart" />
+</p>
+
+<h3>02 / Web &amp; Mobile Development</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=flutter" width="48" alt="Flutter" title="Flutter" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js" />
+</p>
+
+<h3>03 / Database &amp; Backend</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" title="Supabase" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="48" alt="Firebase" title="Firebase" />
+</p>
+
+<h3>04 / AI &amp; Machine Learning</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow" width="48" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" width="48" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" alt="NumPy" title="NumPy" />
+</p>
+
+<h3>05 / Tools &amp; Platforms</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma" title="Figma" />
+</p>
+
+---
+
+<!-- END TECHNOLOGY STACK -->
+
 
 <!-- PORTFOLIO_SYNC_START -->
 
