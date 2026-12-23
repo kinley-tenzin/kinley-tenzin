@@ -3,13 +3,16 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "15 */6 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
       - main
+    paths:
+      - "scripts/generate_snake.py"
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
@@ -23,23 +26,44 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate animated contribution snake
-        uses: Platane/snk/svg-only@v3
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: kinley-tenzin
+          python-version: "3.12"
 
-          outputs: |
-            dist/github-snake.svg?palette=github-dark&color_snake=#a855f7&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
-            dist/github-snake-light.svg?palette=github&color_snake=#a855f7
-
+      - name: Generate animated contribution calendar
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/generate_snake.py
 
-      - name: Publish contribution snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Publish animated SVG
+        shell: bash
+        run: |
+          publish=$(mktemp -d)
 
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          if git ls-remote --exit-code --heads origin output; then
+            git fetch origin output
+            git worktree add --detach "$publish" FETCH_HEAD
+          else
+            git worktree add --detach "$publish" HEAD
+            git -C "$publish" switch --orphan output
+          fi
+
+          cp dist/contribution-snake.svg "$publish/"
+
+          git -C "$publish" config user.name "github-actions[bot]"
+          git -C "$publish" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git -C "$publish" add contribution-snake.svg
+
+          if ! git -C "$publish" diff --cached --quiet; then
+            git -C "$publish" commit -m "Update contribution snake"
+            git -C "$publish" push origin HEAD:refs/heads/output
+          fi
+
+          git worktree remove "$publish"
