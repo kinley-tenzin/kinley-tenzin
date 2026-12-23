@@ -287,33 +287,19 @@ Automatically selected from my public, non-fork, non-archived repositories by la
 <img src="stats/dashboard.svg" width="100%" alt="Public GitHub statistics" />
 
 
+
 <!-- CONTRIBUTION ACTIVITY -->
 
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/kinley-tenzin/kinley-tenzin/output/github-snake.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/kinley-tenzin/kinley-tenzin/output/github-snake-light.svg"
-    />
-    <img
-      alt="GitHub contribution snake animation"
-      src="https://raw.githubusercontent.com/kinley-tenzin/kinley-tenzin/output/github-snake.svg"
-      width="100%"
-    />
-  </picture>
-</div>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/kinley-tenzin/kinley-tenzin/output/contribution-snake.svg"
+    width="100%"
+    alt="Kinley Tenzin animated contribution calendar"
+  />
+</p>
 
 <!-- END CONTRIBUTION ACTIVITY -->
 
-<!-- Optional snake animation: uncomment after the Snake workflow creates output/github-contribution-grid-snake-dark.svg.
-<img src="https://raw.githubusercontent.com/kinley-tenzin/kinley-tenzin/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
--->
 
 [View my contribution history](https://github.com/kinley-tenzin)
 
