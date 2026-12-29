@@ -269,12 +269,12 @@ Automatically selected from my public, non-fork, non-archived repositories by la
 
 | Repository | Language | Stars | Last push (UTC) |
 |---|---|---:|---|
+| **[DrukSmart\_Analytics\_Dashboard](https://github.com/kinley-tenzin/DrukSmart_Analytics_Dashboard)** | — | 0 | 2026-12-29 |
 | **[143-.--](https://github.com/kinley-tenzin/143-.--)** | TypeScript | 0 | 2026-12-23 |
 | **[AI-Analytics-dashboard](https://github.com/kinley-tenzin/AI-Analytics-dashboard)** | Python | 0 | 2026-10-27 |
 | **[usermgmt-02230133](https://github.com/kinley-tenzin/usermgmt-02230133)** | Python | 0 | 2026-10-19 |
 | **[cst-events-site](https://github.com/kinley-tenzin/cst-events-site)** | — | 0 | 2026-09-15 |
 | **[Multistage\_docker\_lab8](https://github.com/kinley-tenzin/Multistage_docker_lab8)** | Python | 0 | 2026-09-01 |
-| **[CTE412\_Lab](https://github.com/kinley-tenzin/CTE412_Lab)** | JavaScript | 0 | 2026-08-19 |
 
 [View all repositories](https://github.com/kinley-tenzin?tab=repositories)
 
